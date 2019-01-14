@@ -15,12 +15,12 @@
 
 ### Android instrumented tests
 
- * io.mockk:mockk-android - Android MockK implementation 
-   * io.mockk:mockk - Android implementation is based on JVM(with JVM agent exclusion)
+ * io.mockk:mockk-android - Android implementation is based on JVM(with JVM agent exclusion)
+   * io.mockk:mockk - JVM MockK implementation
      * io.mockk:mockk-common - common MockK implementation 
        * io.mockk:mockk-dsl - common MockK DSL interface
      * io.mockk:mockk-dsl-jvm - JVM support functions for DSL
-   * io.mockk:mockk-agent-android - call interception for Android
+   * io.mockk:mockk-agent-android - call interception for Android (drop-in replacement for mockk-agent-jvm)
      * io.mockk:mockk-agent-api - call interception for JVM
      * io.mockk:mockk-agent-common - common API(Android and JVM) for call interception
      * org.objenesis:objenesis (2.6) - library to instantiate objects
