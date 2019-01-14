@@ -1,6 +1,6 @@
 ## Main modules
 
-Most of MockK implementation is based on multi-platform code.
+Most of MockK implementation is based on the multi-platform code. Few attempts were made to extend it to JS and Native platforms, but so far only JVM and AIT(Android instrumented test) are supported.
 
 ### JVM
 
