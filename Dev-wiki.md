@@ -1,4 +1,6 @@
-Main modules:
+## Main modules
+
+### JVM
 
  * io.mockk:mockk
    * io.mockk:mockk-dsl-jvm
@@ -11,6 +13,7 @@ Main modules:
      * net.bytebuddy:byte-buddy (1.9.3)
      * net.bytebuddy:byte-buddy-agent (1.9.3)
 
+### Android
 
  * io.mockk:mockk-android
    * io.mockk:mockk-agent-android
