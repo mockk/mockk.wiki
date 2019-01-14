@@ -4,26 +4,26 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
 
 ### JVM
 
- * io.mockk:mockk (mockk/jvm)<br/> ***JVM MockK implementation***
-   * io.mockk:mockk-dsl-jvm (dsk/jvm)<br/> ***JVM support functions for DSL***
-   * io.mockk:mockk-common (mockk/common)<br/> ***common MockK implementation***
-     * io.mockk:mockk-dsl (dsl/common)<br/> ***common MockK DSL interface***
-   * io.mockk:mockk-agent-jvm (agennt/jvm)<br/> ***call interception for JVM***
-     * io.mockk:mockk-agent-common (agent/common)<br/> ***common call interception code(Android and JVM)***
-     * io.mockk:mockk-agent-api (agent/common)<br/> ***common API(Android and JVM) for call interception***
-     * org.objenesis:objenesis (2.6)<br/> ***library to instantiate objects***
-     * net.bytebuddy:byte-buddy (1.9.3)<br/> ***library to modify byte-code***
-     * net.bytebuddy:byte-buddy-agent (1.9.3)<br/> ***library to modify byte-code on flight***
+ * ***io.mockk:mockk*** (mockk/jvm)<br/>JVM MockK implementation
+   * ***io.mockk:mockk-dsl-jvm*** (dsk/jvm)<br/>JVM support functions for DSL
+   * ***io.mockk:mockk-common*** (mockk/common)<br/>common MockK implementation
+     * ***io.mockk:mockk-dsl*** (dsl/common)<br/>common MockK DSL interface
+   * ***io.mockk:mockk-agent-jvm*** (agennt/jvm)<br/>call interception for JVM
+     * ***io.mockk:mockk-agent-common*** (agent/common)<br/>common call interception code(Android and JVM)
+     * ***io.mockk:mockk-agent-api*** (agent/common)<br/>common API(Android and JVM) for call interception
+     * ***org.objenesis:objenesis*** (2.6)<br/>library to instantiate objects
+     * ***net.bytebuddy:byte-buddy*** (1.9.3)<br/>library to modify byte-code
+     * ***net.bytebuddy:byte-buddy-agent*** (1.9.3)<br/>library to modify byte-code on flight
 
 ### Android instrumented tests
 
- * io.mockk:mockk-android (mockk/android)<br/> ***Android implementation is based on JVM(with JVM agent exclusion)***
-   * io.mockk:mockk (mockk/jvm)<br/> ***JVM MockK implementation***
-     * io.mockk:mockk-common (mockk/common)<br/> ***common MockK implementation ***
-       * io.mockk:mockk-dsl (dsl/common)<br/> ***common MockK DSL interface***
-     * io.mockk:mockk-dsl-jvm (dsl/jvm)<br/> ***JVM support functions for DSL***
-   * io.mockk:mockk-agent-android (agent/android)<br/> ***call interception for Android (drop-in replacement for mockk-agent-jvm)***
-     * io.mockk:mockk-agent-common (agent/common)<br/> ***common call interception code(Android and JVM)***
-     * io.mockk:mockk-agent-api (agent/common)<br/> ***common API(Android and JVM) for call interception***
-     * org.objenesis:objenesis (2.6)<br/> ***library to instantiate objects***
-     * com.linkedin.dexmaker:dexmaker (2.12.1)<br/> ***library to modify dex-code***
+ * ***io.mockk:mockk-android*** (mockk/android)<br/>Android implementation is based on JVM(with JVM agent exclusion)
+   * ***io.mockk:mockk*** (mockk/jvm)<br/>JVM MockK implementation
+     * ***io.mockk:mockk-common*** (mockk/common)<br/>common MockK implementation
+       * ***io.mockk:mockk-dsl*** (dsl/common)<br/>common MockK DSL interface
+     * ***io.mockk:mockk-dsl-jvm*** (dsl/jvm)<br/>JVM support functions for DSL
+   * ***io.mockk:mockk-agent-android*** (agent/android)<br/>call interception for Android (drop-in replacement for mockk-agent-jvm)
+     * ***io.mockk:mockk-agent-common*** (agent/common)<br/>common call interception code(Android and JVM)
+     * ***io.mockk:mockk-agent-api*** (agent/common)<br/>common API(Android and JVM) for call interception
+     * ***org.objenesis:objenesis*** (2.6)<br/>library to instantiate objects
+     * ***com.linkedin.dexmaker:dexmaker*** (2.12.1)<br/>library to modify dex-code
