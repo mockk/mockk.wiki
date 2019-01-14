@@ -13,7 +13,7 @@
      * net.bytebuddy:byte-buddy (1.9.3) - library to modify byte-code
      * net.bytebuddy:byte-buddy-agent (1.9.3) - library to modify byte-code on flight
 
-### Android
+### Android instrumented tests
 
  * io.mockk:mockk-android - Android MockK implementation 
    * io.mockk:mockk - Android implementation is based on JVM(with JVM agent exclusion)
