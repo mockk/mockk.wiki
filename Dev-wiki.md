@@ -27,3 +27,20 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
      * ***io.mockk:mockk-agent-api*** (agent/common)<br/>common API(Android and JVM) for call interception
      * ***org.objenesis:objenesis*** (2.6)<br/>library to instantiate objects
      * ***com.linkedin.dexmaker:dexmaker*** (2.12.1)<br/>library to modify dex-code
+
+## Topics
+
+ * Basics
+   * DSL, Gateway, Implementation & Agent layers
+   * MockK/SpyK creation
+   * mockkObject, mockkStatic, mockkConstructor
+   * Mocking by annotation
+   * Tests(prinicples & layout)
+ * Call recording
+   * Recording states
+   * Signatures
+   * Autohinting
+   * Chain detection
+ * Code transformation
+   * ByteBuddy
+   * DEX Maker
