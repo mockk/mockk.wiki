@@ -41,6 +41,12 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
    * Signatures
    * Autohinting
    * Chain detection
+ * Verification 
+   * verify
+   * verifyAll
+   * verifyOrder
+   * verifySequence
+   * verify(timeout=X)
  * Code transformation
    * ByteBuddy
    * DEX Maker
