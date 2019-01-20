@@ -32,10 +32,20 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
 
  * Basics
    * DSL, Gateway, Implementation & Agent layers
-   * MockK/SpyK creation
+   * Mock creation: basic flow
+   * Mock creation: inline instrumentation
+   * Mock creation: subclass instrumentation
+   * Mock creation: instantiation
+   * Mock creation: cancellation
+   * (MockK/SpyK creation)
    * mockkObject, mockkStatic, mockkConstructor
    * Mocking by annotation
    * Tests(prinicples & layout)
+ * Code transformation
+   * ByteBuddy inlining
+   * ByteBuddy subclassing
+   * DEX Maker inlining
+   * DEX Maker subclassing
  * Call recording
    * Recording states
    * Signatures
@@ -47,6 +57,3 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
    * verifyOrder
    * verifySequence
    * verify(timeout=X)
- * Code transformation
-   * ByteBuddy
-   * DEX Maker
