@@ -2,7 +2,7 @@
 
 ## Fresh development setup
 
-1. git clone git@github.com:mockk/mockk.git
+1. `git clone git@github.com:mockk/mockk.git`
 2. install Android SDK (optional)
 3. Open in IntelliJ IDEA
 
