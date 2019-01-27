@@ -1,3 +1,11 @@
+# Dev wiki
+
+## Fresh development setup
+
+1. git clone git@github.com:mockk/mockk.git
+2. install Android SDK (optional)
+3. Open in IntelliJ IDEA
+
 ## Main modules
 
 Most of MockK implementation is based on the multi-platform code. Few attempts were made to extend it to JS and Native platforms, but so far only JVM and AIT(Android instrumented test) are supported.
