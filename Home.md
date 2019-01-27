@@ -1,4 +1,4 @@
-# Dev wiki
+# MockK development wiki
 
 ## Fresh development setup
 
@@ -39,9 +39,9 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
 ## Topics
 
  * Basics
-   * DSL, Gateway, Implementation & Agent layers
-   * Mock creation: basic flow
-   * Mock creation: inline instrumentation
+   * [DSL, Gateway & Agent layers 14:13](https://youtu.be/NZnfpeiBDFA)
+   * [Mock creation - basic flow 21:14](https://youtu.be/JD1ox-yH73g)
+   * [Mock creation - inlining 29:32](https://youtu.be/9rxw6BEWo-4)
    * Mock creation: subclass instrumentation
    * Mock creation: instantiation
    * Mock creation: cancellation
