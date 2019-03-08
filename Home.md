@@ -40,6 +40,8 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
 
 ### Transformation dumping
 
+To see results of class transformation(and untransformation) add following system variable: `java  -Dio.mockk.classdump.path=some-directory ...`
+
 ### Enabling trace logs
 
 ### Accessing information in IDEA Debugger
