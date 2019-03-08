@@ -81,9 +81,11 @@ Just use the following expression:
 
 This particular gives access to all stubs, but you may access different other objects from `JvmMockKGateway`
 
-One more useful:
+Few more useful:
 ```
 (((MockKGateway.implementation() as JvmMockKGateway).mockFactory as JvmMockFactory).proxyMaker as io.mockk.proxy.jvm.ProxyMaker)
+
+Class.forName("io.mockk.proxy.jvm.dispatcher.JvmMockKDispatcher").getDeclaredFields()[0].apply{ isAccessible = true }.get(Class.forName("io.mockk.proxy.jvm.dispatcher.JvmMockKDispatcher"))
 ```
 
 ## Topics
