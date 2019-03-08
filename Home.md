@@ -53,7 +53,7 @@ After running your code transformed class files should appear in `some-directory
 Just use the following expression: 
 
 ```
-(MockKGateway.implementation() as JvmMockKGateway).stubRepo.stubs.map
+((MockKGateway.implementation() as JvmMockKGateway).stubRepo.stubs as JvmWeakConcurrentMap).map
 ```
 
 This particular gives access to all stubs, but you may access different other objects from `JvmMockKGateway`
