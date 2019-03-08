@@ -64,7 +64,7 @@ Put `logback-test.xml` in your resources(`test-resources`) folder:
         </layout>
     </appender>
 
-    <root level="debug">
+    <root level="trace">
         <appender-ref ref="STDOUT"/>
     </root>
 
