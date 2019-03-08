@@ -81,6 +81,11 @@ Just use the following expression:
 
 This particular gives access to all stubs, but you may access different other objects from `JvmMockKGateway`
 
+One more useful:
+```
+(((MockKGateway.implementation() as JvmMockKGateway).mockFactory as JvmMockFactory).proxyMaker as io.mockk.proxy.jvm.ProxyMaker)
+```
+
 ## Topics
 
  * Basics
