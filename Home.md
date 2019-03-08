@@ -73,7 +73,7 @@ Put `logback-test.xml` in your resources(`test-resources`) folder:
 
 ### Accessing information in IDEA Debugger
 
-Just use the following expression: 
+#### Mock to stub map
 
 ```
 ((MockKGateway.implementation() as JvmMockKGateway).stubRepo.stubs as JvmWeakConcurrentMap).map
@@ -81,17 +81,25 @@ Just use the following expression:
 
 This particular gives access to all stubs, but you may access different other objects from `JvmMockKGateway`
 
-Few more useful:
+#### Proxy maker object
+
 ```
 (((MockKGateway.implementation() as JvmMockKGateway).mockFactory as JvmMockFactory).proxyMaker as io.mockk.proxy.jvm.ProxyMaker)
 ```
 
+#### Dispatcher object
 
 ```
 Class.forName("io.mockk.proxy.jvm.dispatcher.JvmMockKDispatcher").getDeclaredFields()[0].apply{ isAccessible = true }.get(Class.forName("io.mockk.proxy.jvm.dispatcher.JvmMockKDispatcher"))
 ```
 
 ![Handlers in watch](https://mockk.io/wiki/dispatcher-handlers.png)
+
+#### Self call eliminator object
+
+```
+(Class.forName("io.mockk.proxy.jvm.advice.SelfCallEliminator").declaredFields[0].apply { isAccessible = true }.get(Class.forName("io.mockk.proxy.jvm.advice.SelfCallEliminator")) as ThreadLocal<*>).get()
+```
 
 ## Topics
 
