@@ -40,7 +40,11 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
 
 ### Transformation dumping
 
-To see results of class transformation(and untransformation) add following system variable: `java  -Dio.mockk.classdump.path=some-directory ...`
+To see results of class transformation(and untransformation) add following system variable: 
+```
+java  -Dio.mockk.classdump.path=some-directory ...
+```
+After running your code transformed class files should appear in `some-directory`.
 
 ### Enabling trace logs
 
