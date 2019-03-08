@@ -50,7 +50,13 @@ After running your code transformed class files should appear in `some-directory
 
 ### Accessing information in IDEA Debugger
 
-Just use following expression: `(MockKGateway.implementation() as JvmMockKGateway).stubRepo.allStubs`. This particular gives access to all stubs, but you may access different other objects from `JvmMockKGateway`
+Just use following expression: 
+
+```
+(MockKGateway.implementation() as JvmMockKGateway).stubRepo.stubs.map
+```. 
+
+This particular gives access to all stubs, but you may access different other objects from `JvmMockKGateway`
 
 ## Topics
 
