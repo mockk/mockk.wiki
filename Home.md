@@ -36,6 +36,16 @@ Most of MockK implementation is based on the multi-platform code. Few attempts w
      * ***org.objenesis:objenesis*** (2.6)<br/>library to instantiate objects
      * ***com.linkedin.dexmaker:dexmaker*** (2.12.1)<br/>library to modify dex-code
 
+## Troubleshooting
+
+### Transformation dumping
+
+### Enabling trace logs
+
+### Accessing information in IDEA Debugger
+
+Just use following expression: `(MockKGateway.implementation() as JvmMockKGateway).stubRepo.allStubs`. This particular gives access to all stubs, but you may access different other objects from `JvmMockKGateway`
+
 ## Topics
 
  * Basics
