@@ -48,6 +48,29 @@ After running your code transformed class files should appear in `some-directory
 
 ### Enabling trace logs
 
+Put `logback-test.xml` in your resources(`test-resources`) folder:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <statusListener class="ch.qos.logback.core.status.NopStatusListener"/>
+
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <layout class="ch.qos.logback.classic.PatternLayout">
+            <Pattern>
+                %d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n
+            </Pattern>
+        </layout>
+    </appender>
+
+    <root level="debug">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+</configuration>
+```
+
 ### Accessing information in IDEA Debugger
 
 Just use the following expression: 
