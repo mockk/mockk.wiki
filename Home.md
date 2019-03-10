@@ -1,5 +1,7 @@
 # MockK development wiki
 
+![Keboard](https://mockk.io/doc/keyboard.jpg)
+
 ## Fresh development setup
 
 1. `git clone git@github.com:mockk/mockk.git`
