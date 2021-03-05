@@ -2,11 +2,21 @@
 
 ![Keboard](https://mockk.io/doc/keyboard.jpg)
 
-## Fresh development setup
+Fresh development setup
+* Clone repo by executing `git clone git@github.com:mockk/mockk.git`
+* [Optional] Install [Android SDK](https://developer.android.com/about/versions/11/setup-sdk) and [Android NDK](https://developer.android.com/studio/projects/install-ndk)
+* Build project by executing `./gradlew` build or use IntelliJ IDEA integrated tools to build and test
 
-1. `git clone git@github.com:mockk/mockk.git`
-2. install Android SDK (optional)
-3. Open in IntelliJ IDEA
+To run all tests, execute:
+```sh
+./gradlew test
+```
+or to run a specific test:
+```sh
+./gradlew :mock-jvm:test --tests "io.mockk.gh*"
+```
+This will run all tests of project _mock-jvm_ that are in package _io.mockk.gh_
+For more rules you can reference [Gradle docs](https://docs.gradle.org/current/userguide/java_testing.html#simple_name_pattern)
 
 ## Troubleshooting
 
